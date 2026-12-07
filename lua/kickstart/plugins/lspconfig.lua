@@ -223,6 +223,12 @@ local servers = {
       },
     },
   },
+
+  sqruff = {
+    filetypes = { 'sql' },
+    cmd = { 'sqruff', 'lsp' },
+    root_markers = { '.sqruff', '.git' },
+  },
 }
 
 vim.pack.add {
