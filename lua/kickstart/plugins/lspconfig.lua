@@ -229,6 +229,8 @@ local servers = {
     cmd = { 'sqruff', 'lsp' },
     root_markers = { '.sqruff', '.git' },
   },
+
+  zls = {},
 }
 
 vim.pack.add {
